@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width">
+<title>besmella-quake - July 2001</title>
+<link rel="stylesheet" href="../besmella.css">
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div id="content">
+<div id="side">
+<a id="qw" href="../" aria-label="home"></a>
+<div class="menutitle">Columns</div>
+<div class="menucontent"><div><span>28 Jan 07</span><a class="menu" href="../columns/spirit/">spirit</a></div><div><span>08 Jul 06</span><a class="menu" href="../columns/joulukuu/">joulukuu</a></div><div><span>31 May 06</span><a class="menu" href="../columns/aquashark/">aquashark</a></div><div><span>25 May 06</span><a class="menu" href="../columns/doc/">doc</a></div><div><span>21 May 06</span><a class="menu" href="../columns/peppe/">peppe</a></div><div><span>25 Apr 06</span><a class="menu" href="../columns/insane/">insane</a></div><div><span>06 Apr 06</span><a class="menu" href="../columns/up2nogood/">up2nogood</a></div><div><span>21 Mar 06</span><a class="menu" href="../columns/dracs/">dracs</a></div><div><span>07 Feb 06</span><a class="menu" href="../columns/def/">def</a></div><div><span>05 Feb 06</span><a class="menu" href="../columns/dirtbox/">dirtbox</a></div><div><span>23 Jan 06</span><a class="menu" href="../columns/skawt/">skawt</a></div><div><span>19 Jan 06</span><a class="menu" href="../columns/third/">third</a></div><div><span>13 Jan 06</span><a class="menu" href="../columns/pc9630/">pc9630</a></div><div><span>04 Jan 06</span><a class="menu" href="../columns/gaz/">gaz</a></div><div><span>18 Jun 05</span><a class="menu" href="../columns/hammy/">hammy</a></div><div><span>01 May 05</span><a class="menu" href="../columns/mike/">mike</a></div><div><span>02 Dec 04</span><a class="menu" href="../columns/apokalypze/">apokalypze</a></div><div><span>30 Nov 04</span><a class="menu" href="../columns/noj/">noj</a></div><div><span></span><a class="menu" href="../columns/">all columns</a></div></div>
+<div class="menutitle">Interviews</div>
+<div class="menucontent"><div><span>21 Jan 01</span><a class="menu" href="../interviews/akke.html">FF.aKKe</a></div><div><span>02 Jan 01</span><a class="menu" href="../interviews/tim.html">Tim</a></div><div><span>20 Dec 00</span><a class="menu" href="../interviews/beasil.html">BeasiL</a></div><div><span>10 Nov 00</span><a class="menu" href="../interviews/cenobite.html">Cenobite</a></div><div><span>30 Aug 00</span><a class="menu" href="../interviews/jemhadar.html">Jem'Hadar</a></div><div><span>15 Aug 00</span><a class="menu" href="../interviews/zzjohnzz.html">ZzJohnzZ</a></div><div><span>24 Jul 00</span><a class="menu" href="../interviews/paradoks.html">[E]ParadokS</a></div><div><span>17 Feb 00</span><a class="menu" href="../interviews/niko.html">[9]Nikodemus</a></div><div><span>27 Oct 99</span><a class="menu" href="../interviews/diablo.html">D!ABLO</a></div><div><span>04 Oct 99</span><a class="menu" href="../interviews/frib.html">Mr.Fribbles</a></div></div>
+<div class="menutitle">Hosted</div>
+<div class="menucontent"><div><span></span><a class="menu" href="/clans/outta-town-all-stars/">OTAS</a></div></div>
+</div>
+<div id="main">
+<div id="nav"><a href="../"><img src="../img/nav_home_half.gif" alt="home" width="36" height="25"></a><a href="../archives.html"><img src="../img/nav_archives_half.gif" alt="archives" width="52" height="25"></a></div>
+<a id="quakescape" href="../" aria-label="home"></a>
+<div id="news">
+<h1>July 2001</h1>
+<article id="p99655001392085">
+<div class="newsheader"><span class="newstitle">English 2.62 Update</span><span class="newsdate">3:26 AM - 31 July 2001</span></div>
+<div class="newscontent">I was emailed an english translation of the last QW CLient 2.62 update. I was told to proof-read it before posting it but i dont have time so here is the info on qw client 2.62's last update:<blockquote><ul><li>Since QW engine behaves incorrectly with FPS &gt;72 <tt>cl_maxfps</tt> limit set back to 72.<br>  Bugs become apparent on slope surfaces and I don't want to look into it now.<br>  For those infamiliar with this issue here is a <a href="#MISSING-DEMO-http://2wp.formoza.ru/files/sniper-skalolaz.qwz">demo</a></li><li>Quotes handling in <tt>echo</tt> fixed <br></li><li>Demo-player remembers last played file name. During next call cursor is positioned on that file.<br>  Thanks to <b>Sergio</b> for the code.</li><li>Minor fixes in message buffer by Sergio.</li><li>since some script-writers turned-out to be too skillful and managed to write<br>  automatic shooting script based on <tt>id</tt> variable <tt>last_id_nick</tt> has been removed.<br>  For teammates ids it's still possible to assign any triggers. For enemy ids triggers<br>  do not work yet.</li><li>Characters with code &gt;127 are allowed in <tt>setinfo</tt>. Minor bugfixes in <tt>info</tt> handling.</li><li>It's possible from now to assign triggers to changes in <tt>userinfo</tt>.<br>  <tt>cl_setinfo_triggers</tt> variable (default "") contains a space-separated list of <tt>userinfo</tt> variables.<br>  Changes to any of these will fire triggers. In case of trigger firing for variable<br>  <tt>varname</tt> alias <tt>f_setinfo_varname</tt> is called with two parameters: player's name and variable value.<br>  <p><br>  <tt><br>cl_setinfo_triggers "rate"<br><br>alias f_setinfo_rate "if %2 &gt; 5000 then say %1: your rate set to %2. <br><br>Decrease rate to 5000!"<br>  </tt><br><br>  Triggers are not fired for skin, topcolor and bottomcolor in TeamFortress :) So it'll be possible<br>  to pass information in htracker via <tt>setinfo</tt> without console flood.</p></li><li>It's now possible to encrypt string on the client. <tt>crypt &lt;cvar&gt;</tt> command<br>  encrypts/decrypts <tt>cvar</tt> variable. Key is taken from the <tt>cl_ctypr_key</tt> variable.<br>  Limitation: encrypted varibale and key should contain only ASCII characters (with the code &lt;127). Example:<br>  <tt><br>  cl_crypt_key "Crypt algorithm is simple"<br>  set text "Very Secret string!"<br>  echo @text<br>  crypt text<br>  echo @text<br>  crypt text<br>  echo @text</tt></li></ul></blockquote>Check out the <a href="http://2wp.formoza.ru/qw262/">QW Client 2.62</a> Page.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99623327925820">
+<div class="newsheader"><span class="newstitle">flash game</span><span class="newsdate">11:27 AM - 27 July 2001</span></div>
+<div class="newscontent">New fps game out <a href="http://www.rollochan.com/funny/xiaoxiao.swf">here</a></div>
+<div class="newscomments">pinky</div>
+</article>
+<article id="p99610877184633">
+<div class="newsheader"><span class="newstitle">Wang quake Closed</span><span class="newsdate">12:52 AM - 26 July 2001</span></div>
+<div class="newscontent">D1H's and my site, Wang Quake, is closed. Thanks to our avid readers (yes, all two of you :) for keeping the hits coming and enjoying what we had to say. Thanks tons also to sparky and puglet for hosting us, we really appreciate it. Sorry if it seems a little ungrateful to just drop the site without any notice, but we have good reason. <br><br>But don't worry, I doubt either of us will stay out of the quake site scene for very long. Thanks again to all our former readers :)</div>
+<div class="newscomments">Chronos</div>
+</article>
+<article id="p99603874054400">
+<div class="newsheader"><span class="newstitle">Telstra ADSL Refund.</span><span class="newsdate">5:25 AM - 25 July 2001</span></div>
+<div class="newscontent">Due to the extremely bad quality of Telstra's ADSL Service they are going to refund all of the July's Payments?<br><br>Check out <a href="http://www.bigpond.com/broadband/adsl/faq/loyalty.asp">This Link</a>.<br><br>Ta to PC for the info :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99603756523196">
+<div class="newsheader"><span class="newstitle">New QW 2.62</span><span class="newsdate">5:06 AM - 25 July 2001</span></div>
+<div class="newscontent">There has been an update to the QW 2.62 Client, i cant read what the changes are but here are the downloads:<br>-<a href="http://2wp.formoza.ru/files/qwcl262_2307.zip">Win32-Soft</a><br>-<a href="http://2wp.formoza.ru/files/glqwcl262_2307.zip">Win32-GL</a><br>-<a href="http://2wp.formoza.ru/files/qwcl262_2307.gz">Linux-SVGALib</a><br>-<a href="http://2wp.formoza.ru/files/qwcl262_2307.x11.gz">Linux-X11</a><br><br>Check out the <a href="http://2wp.formoza.ru/qw262/">QW 2.62 Client Website</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99579144234539">
+<div class="newsheader"><span class="newstitle">mani def fuzz</span><span class="newsdate">8:44 AM - 22 July 2001</span></div>
+<div class="newscontent">Mani defeated Fuzz 2 maps to 1 to eliminate fuzz from the BGi.<br>Demos from Mani's Pov:<br>dm2<br>dm4<br>dm6<br><br>The Draw has been updated.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99578803897768">
+<div class="newsheader"><span class="newstitle">Challenge.TV Config's</span><span class="newsdate">7:47 AM - 22 July 2001</span></div>
+<div class="newscontent">Challenge.TV have just opened their new "Config Section".<br>But not only can you download their config, you can see what mouse they use. As AgenT said:<blockquote>"What is the use of knowing the sense if you do not know the mouse it was created for?"</blockquote>Check it out <a href="http://www.challenge-tv.com/configs/">here</a>.</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99576291849041">
+<div class="newsheader"><span class="newstitle">The Aquathearter</span><span class="newsdate">12:48 AM - 22 July 2001</span></div>
+<div class="newscontent">Reading on <a href="../columns/arkaan/">Arkaan's Column</a>, his brother amok, the creater of possibly the most popular dmm4 map ever, 'the amphithearter', has released another map called 'the Aquathearter':<blockquote>Due to the popularity of 'Amphi' and a number of requests for a 'water' version of the map, AmoK has released the official 'water' version named 'The Aquatheartre'. It essentially the same as 'The Amphitheartre' except that the lava has been replaced with water. This should make it more compatible with some of the popular bots around. <br><br>You can get the new version here --&gt; Aqui.zip</blockquote>Check it out :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99571904135226">
+<div class="newsheader"><span class="newstitle">Povo does it again</span><span class="newsdate">12:37 PM - 21 July 2001</span></div>
+<div class="newscontent">Reducing e4m1 by one more second<br><br><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/sparky/6/<a href="https://demos.quake.world/db3/db37e37164fbeb0ca48237a5083bf83e1f7e3efaeba0b732d922aaad6768a6c2">demo</a><br>-e3m1/povo-hat/27/<a href="https://demos.quake.world/377/3778e81b5f5c21dfd6f674d1d45937b8ab5435c8a0e3fca155c596fa171383b4">demo</a><br>-e4m1/povo-hat/25/<a href="https://demos.quake.world/bfb/bfba06feb5a914ec498b4d0f17cad0d7f375c00d34613ef7188b1e444e80564e">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99561727190965">
+<div class="newsheader"><span class="newstitle">Speed Comp Finishing</span><span class="newsdate">8:21 AM - 20 July 2001</span></div>
+<div class="newscontent">There is currently ONE WEEK left to try and better the current times of the speed comp.'<br><br>Currently <a href="http://povo-hat.besmella-quake.com/">Povo-Hat</a> is leading 3 out of the 4 maps in the speed comp. To see the demos and the current times of e1m1, e2m1, e3m1 and e4m1 check out the speed comp page HERE.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99561714273046">
+<div class="newsheader"><span class="newstitle">OMFG?</span><span class="newsdate">8:19 AM - 20 July 2001</span></div>
+<div class="newscontent">OMG is the only way to describe povo-hat's new e4m1 demo in 26 seconds. Very much worth the download.<br><br><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/sparky/6/<a href="https://demos.quake.world/db3/db37e37164fbeb0ca48237a5083bf83e1f7e3efaeba0b732d922aaad6768a6c2">demo</a><br>-e3m1/povo-hat/27/<a href="https://demos.quake.world/377/3778e81b5f5c21dfd6f674d1d45937b8ab5435c8a0e3fca155c596fa171383b4">demo</a><br>-e4m1/povo-hat/26/<a href="https://demos.quake.world/744/744032081282196e2c84633a5c9dd9ff37af3d9995b9e02ef077337f3a85b993">demo</a><br><br>There is currently one week left to try and improve on these times.<br><br>(NOTE: The link to povo's e3m1 demo has been fixed.)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99551573160686">
+<div class="newsheader"><span class="newstitle">Comments Fixed</span><span class="newsdate">4:08 AM - 19 July 2001</span></div>
+<div class="newscontent">The problem with *nix users in netscape not being able to post comments has been fixed.<br><br>The problem lied in our style sheet which made the text boxes look sexy. Well now they are no longer sexy but ppl can post comments :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99546871643154">
+<div class="newsheader"><span class="newstitle">HPB Dmm4 Comp</span><span class="newsdate">3:05 PM - 18 July 2001</span></div>
+<div class="newscontent">People have one week to play their next game in the HPB dmm4 comp.<br>Just so people dont MIX UP THE DRAW, here is the current list of games waiting to be played:<br><b>-winners bracket</b><br>Phirefly vs 1nertia<br><b>-losers bracket</b><br>ark vs dookie<br>xcalibre vs subzero<br>thermal vs delinquent<br><br>If you cant get a response from the other person let me know and you will be awarded the win when one week is up.<br><br>Check out the dmm4 page</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9952891264278">
+<div class="newsheader"><span class="newstitle">Fuzz def Miyagi</span><span class="newsdate">1:12 PM - 16 July 2001</span></div>
+<div class="newscontent">Fuzz beat Miyagi 2-1<br>Aerowalk: Miyagi won.<br>dm2: Fuzz won.<br>dm4: Fuzz was winning when a server crash occured. Miyagi decided to give the win to fuzz.<br><br><a href="https://demos.quake.world/0ee/0ee003564582ab70bafefdb21a0d66cd3d93f1b2f49c1602eb9803c093dd3115">Fuzz(Pov) vs Miyagi dm2</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99521618382793">
+<div class="newsheader"><span class="newstitle">QW Client 2.62</span><span class="newsdate">4:56 PM - 15 July 2001</span></div>
+<div class="newscontent">An English Readme is now available for <a href="http://2wp.formoza.ru/qw262/">QW Client 2.62</a>.<br><br>After having a read through the english readme file, i notice there is an absolute shitload of features in this client that i didn't realise before hand (maybe due to the fact i only know english.).<br><br>Majority of the features would be better for TF Players (and designed for?) but this client is definately worth a look.<br><br>Check out the <a href="http://2wp.formoza.ru/qw262/">QW Client 2.62</a> website or check out the <a href="http://2wp.formoza.ru/qw262/eng_doc.txt">English Readme</a>.<br><br>Post your comments on what you think of this client.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99511687531011">
+<div class="newsheader"><span class="newstitle">No Game Tonight</span><span class="newsdate">1:21 PM - 14 July 2001</span></div>
+<div class="newscontent">It looks like the <a href="/challenge-smackdown/">Smackdown</a>.AU Final will not happen tonight between FA and RB due to RB not being able to field a team?</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9950963932526">
+<div class="newsheader"><span class="newstitle">Harl Interview</span><span class="newsdate">7:39 AM - 14 July 2001</span></div>
+<div class="newscontent">Challenge.<a href="/challenge-smackdown/">Smackdown</a> have done an interview with CPL4Year winner (yay) Harl.<br><br>Here's a "snippet" (TM Tray?)<blockquote>Even tho none of the big name euros were there, it was still satisfying because i did what i went there to do. It was still difficult in a way, and being able to overcome some decent opposition when i wasnt aiming/moving so well was a good experience for me because my whole approach to each duel revolves around me being able to out-aim the opposition also it was just good to put the americans in their place :)</blockquote>Unfortunatley there have been a couple of gay comments posted that have marred it, but check it out <a href="/challenge-smackdown/hq/interviews/comments/22142.html">here</a> anyway.</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99504976693825">
+<div class="newsheader"><span class="newstitle">Quake ShareWare Birthday</span><span class="newsdate">6:42 PM - 13 July 2001</span></div>
+<div class="newscontent">Yesterday (Friday) was 5 years since Shareware v1.01 Quake was released :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99494791728493">
+<div class="newsheader"><span class="newstitle">QW Commentary</span><span class="newsdate">2:25 PM - 12 July 2001</span></div>
+<div class="newscontent">Hoony, being the champ he is, has been pushing for commentary to be put into demos, because as he says, "Its like watching football with the volume down" (Or somthing like that :).<br><br>Over at <a href="http://prewar.challenge-au.com">Pre-War</a> there is a new demo out, which is the Harl vs CZM DM6 game from the CPL. The only difference is that the player from the game, Harl, is the one doing the commentary, so you get a real good perspective on what he was thinking.<br><br>Check it out over <a href="http://prewar.challenge-au.com/comments.php3?pageid=1437&amp;aid=22112">here</a>.</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99494478023556">
+<div class="newsheader"><span class="newstitle">Smackdown #2 AU Final</span><span class="newsdate">1:33 PM - 12 July 2001</span></div>
+<div class="newscontent">I have just gotten word from <a href="http://wart.besmella-quake.com/">Wart</a> that the <a href="/challenge-smackdown/">Smackdown</a>.AU final between Reborn and Fallen Angels (the winner of season 1) is going to be THIS SATURDAY.<br><br>With a bit of luck the <a href="http://www.ipgn.com.au/">iPGN</a> <a href="http://qizmo.sci.fi/">Qizmo</a> will be online so as many ppl as possible will beable will beable to spec. I myself will be one of the cams now that i am a Cable Slut.<br><br>It is not definate but the games will be around 11pm.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99494416164714">
+<div class="newsheader"><span class="newstitle">Povo Improves e3m1 Again</span><span class="newsdate">1:22 PM - 12 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/sparky/6/<a href="https://demos.quake.world/db3/db37e37164fbeb0ca48237a5083bf83e1f7e3efaeba0b732d922aaad6768a6c2">demo</a><br>-e3m1/povo-hat/27/demo<br>-e4m1/povo-hat/45/<a href="https://demos.quake.world/341/34148f7eb88887fc8834cbebf90ef667670a6344d05a1ad1b7b333ac402faba0">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99494411672869">
+<div class="newsheader"><span class="newstitle">Povo Improves e3m1</span><span class="newsdate">1:21 PM - 12 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/sparky/6/<a href="https://demos.quake.world/db3/db37e37164fbeb0ca48237a5083bf83e1f7e3efaeba0b732d922aaad6768a6c2">demo</a><br>-e3m1/povo-hat/28/demo<br>-e4m1/povo-hat/45/<a href="https://demos.quake.world/341/34148f7eb88887fc8834cbebf90ef667670a6344d05a1ad1b7b333ac402faba0">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99489965589421">
+<div class="newsheader"><span class="newstitle">/me takes e2m1</span><span class="newsdate">1:00 AM - 12 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/sparky/6/<a href="https://demos.quake.world/db3/db37e37164fbeb0ca48237a5083bf83e1f7e3efaeba0b732d922aaad6768a6c2">demo</a><br>-e3m1/povo-hat/30/demo<br>-e4m1/povo-hat/45/<a href="https://demos.quake.world/341/34148f7eb88887fc8834cbebf90ef667670a6344d05a1ad1b7b333ac402faba0">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9948984381586">
+<div class="newsheader"><span class="newstitle">Povo Owns it up</span><span class="newsdate">12:40 AM - 12 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/27/<a href="https://demos.quake.world/ca0/ca016a8a60e6b56c5ea34a109b40c9fc5ff67e583a1abe3213dcf7dfb766b11d">demo</a><br>-e2m1/povo-hat/7/<a href="https://demos.quake.world/456/4563861bf61eb3d3f7ee342231d9092834e6eef5833e2a3430591434e4112e32">demo</a><br>-e3m1/povo-hat/30/demo<br>-e4m1/povo-hat/45/<a href="https://demos.quake.world/341/34148f7eb88887fc8834cbebf90ef667670a6344d05a1ad1b7b333ac402faba0">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99487267248101">
+<div class="newsheader"><span class="newstitle">More Results</span><span class="newsdate">5:31 PM - 11 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/sparky/29/<a href="https://demos.quake.world/f5b/f5b6f13b326440dd3d201691c4a0318ee85d5373a3af90717665578a4cb01e3a">demo</a><br>-e2m1/povo-hat/7/<a href="https://demos.quake.world/456/4563861bf61eb3d3f7ee342231d9092834e6eef5833e2a3430591434e4112e32">demo</a><br>-e3m1/povo-hat/30/demo<br>-e4m1/povo-hat/45/<a href="https://demos.quake.world/341/34148f7eb88887fc8834cbebf90ef667670a6344d05a1ad1b7b333ac402faba0">demo</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99487117128185">
+<div class="newsheader"><span class="newstitle">First Results In</span><span class="newsdate">5:06 PM - 11 July 2001</span></div>
+<div class="newscontent"><b>Map/Current Leader/Time/demo</b><br>-e1m1/povo-hat/30/<a href="https://demos.quake.world/473/473bdec4262773f4ad7505a772a6175ae1f5569ea2c497f761d083111c2e9c1c">demo</a><br>-e2m1/povo-hat/7/<a href="https://demos.quake.world/456/4563861bf61eb3d3f7ee342231d9092834e6eef5833e2a3430591434e4112e32">demo</a><br>-e3m1/povo-hat/30/demo<br>-e4m1/crazymac/crazydog/tmpugsmum</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99486558593544">
+<div class="newsheader"><span class="newstitle">Skitz is Out</span><span class="newsdate">3:33 PM - 11 July 2001</span></div>
+<div class="newscontent">Skitz is out, he doesn't play anymore.<br><br>Fuzz now to play Miyagi, the winner of that play Mani, the winner of that play Adder.<br><br>Or something :) Check out the Draw.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99486539241421">
+<div class="newsheader"><span class="newstitle">Mik Out</span><span class="newsdate">3:29 PM - 11 July 2001</span></div>
+<div class="newscontent">I have been meaning to post this earlier....<br><br>Still no demos from mik of the first 2 rounds... really cant proceed.... cbf waiting a million years for this comp.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99486520940572">
+<div class="newsheader"><span class="newstitle">Naming of Demos</span><span class="newsdate">3:26 PM - 11 July 2001</span></div>
+<div class="newscontent">Please name demos as follows:<blockquote>name_map_time.qwz</blockquote>For Example:<blockquote>sparky_e1m1_25.qwz</blockquote>Use <a href="http://qizmo.sci.fi/">Qizmo</a> to convert to .qwz</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99486499180663">
+<div class="newsheader"><span class="newstitle">Speed Comp Open</span><span class="newsdate">3:23 PM - 11 July 2001</span></div>
+<div class="newscontent">BesMella Speed Comp SinglePlayer Edition is now open.<br><br>The comp involves running through the first level of each episode in quakeworld on nightmare using <a href="http://zquake.sourceforge.net/">ZQuake</a> Client+Server (Must be latest one). Runs should be equal or if not faster than Quake Done Quick times as QW Phyics and bunnyhopping can be used.<br><br>Click on the 'Speed Comp' link on the Right hand side Menu.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99486484749984">
+<div class="newsheader"><span class="newstitle">Speed Comp Open</span><span class="newsdate">3:20 PM - 11 July 2001</span></div>
+<div class="newscontent">Ok use <a href="http://zquake.sourceforge.net/">ZQuake</a> Client+Server LATEST VERSION (which has time fix).<br>go single player......<br>Current Maps:<br>e1m1.<br>e2m1.<br>e3m1.<br>e4m1.<br><br>Winner will be the person who can do the map the fastest on <b>NIGHTMARE</b> skill level.<br><br>Email me DEMOS of your runs in QWZ format.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99481218380242">
+<div class="newsheader"><span class="newstitle">AU Kteams Pro Server</span><span class="newsdate">12:43 AM - 11 July 2001</span></div>
+<div class="newscontent">KillingTime (who runs the KYUSS Duel and Teamplay servers) has started up a KTeams Pro server for anyone who wants to try out all of its features. Simply connect to:<blockquote>138.25.61.167:27503</blockquote>Those just wanting to try out the railgun you just need to type <b>dmm6</b> (dmm3 with rail) or <b>dmm7</b> (dmm4 with rail). <b>impulse 9</b> switches to rail.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9947457412691">
+<div class="newsheader"><span class="newstitle">QW Client 2.62</span><span class="newsdate">6:15 AM - 10 July 2001</span></div>
+<div class="newscontent"><a href="http://2wp.formoza.ru/qw262/">QW Client 2.62</a>, from what i can tell, has had a new version released. I cannot tell you what is in the new version because i only know english. If you are up for a challenge or know russian? give it a go.<br><br>(What happened to that translation psylex?)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9945600057888">
+<div class="newsheader"><span class="newstitle">ZQuake Closes Shop</span><span class="newsdate">2:40 AM - 8 July 2001</span></div>
+<div class="newscontent">Those people wanting new features in <a href="http://zquake.sourceforge.net/">ZQuake</a> will be unhappy to learn that Tonik is closing up shop and will not continue work on <a href="http://zquake.sourceforge.net/">ZQuake</a><br><br>Tonik says on the <a href="http://zquake.sourceforge.net/">ZQuake</a> website how real life will have to take over.<br><br>The latest version of <a href="http://zquake.sourceforge.net/">ZQuake</a> has a rather large amount of features and can be downloaded from the <a href="http://zquake.sourceforge.net/">ZQuake</a> Website.<br><br>There is still other clients still in developement such as More Quakeworld, <a href="http://quake.sourceforge.net/">QuakeForge</a>, KrimZon???, Prewar??? and QW262.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99443241526098">
+<div class="newsheader"><span class="newstitle">KTeams Pro 1.42b</span><span class="newsdate">3:13 PM - 6 July 2001</span></div>
+<div class="newscontent">RXR (who has worked on MQWCL) made Kteams PRO which boasts some new dmm settings aswell as many other features. Here is a list of new features ripped straight from the readme:<blockquote>- during the game nothing can be changed in the mod settings, even using rcon.<br>  KTPRO remembers the settings from the start of the game and doesn't need to consult<br>  server variables or localinfos<br>- ingame menu<br>- judge option (extended admin rights)<br>- race mod<br>- rocket launcher speed checking system (restarts server when rockets are too slow)<br>- spectators now can be seen on the server!<br>- new deathmatch modes dmm6 (dmm3 + railgun) and dmm7 (dmm4 + railgun)<br>- new weapon - railgun (only in dmm6 and dmm7) - impulse 9<br>- elect now also works for spectators<br>- self shutdown on time (time set in server.cfg)<br>- admin and jugde on IP<br>- limited time ban<br>- built in fps independent forward jump<br>- shaft enable/disable option in dmm4<br>- new stats: sg, ssg and lg efficiency; number of direct rl shots<br>- admin can change player/spectator limit<br>- ingame floodprot changes<br>- rights for commands can now be given to: noone, admins, elected admins too,<br>  only real admins, only real judges, elected judges too, all players.<br>- series of commands 1on1, 2on2, 3on3, 4on4, ffa - changing deatchmatch, timelimit, maxplayers<br>  and so on<br>- fps and speed list<br>- practice mode (all buttons and elevators work in prewar)<br>- new pause (kpause) - replacing forcepause. Players can now reconnect during the game and server will restore their<br>  stats, position and items (only when kpause is on before player drops)<br>- automatic kpause - when player drops due to timeout<br>- autoconfig execing apropriate config for map and/or deathmatch mode<br>- severinfo uptime - tells how long sever has been working<br>- severinfo visited - tells how many players visited the server</blockquote>I have uploaded it to besmella and you can download it from here. Ta to freedy for the mod :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99429655267806">
+<div class="newsheader"><span class="newstitle">New Speed Comp</span><span class="newsdate">1:29 AM - 5 July 2001</span></div>
+<div class="newscontent">I saw on the <a href="http://zquake.sourceforge.net/">ZQuake</a> website that the "time" display bug has been fixed for the <a href="http://zquake.sourceforge.net/">ZQuake</a> single player. This means we can now run a single player speed comp (but with qw physics, not slow nq).<br><br>When i get a chance i will run a comp of who can do the maps fastest. With practice the QdQ times should beable to be beaten as bunny hopping is now a part of the single player game.<br><br>Grab <a href="http://zquake.sourceforge.net/">ZQuake</a> (Client+Server Version) to start practicing single player in QW.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99421481290166">
+<div class="newsheader"><span class="newstitle">Warts Lan #11</span><span class="newsdate">2:46 AM - 4 July 2001</span></div>
+<div class="newscontent"><a href="http://wart.besmella-quake.com/">Wart</a>'s Lan is THIS WEEKEND. For those that dont know (and you should know by now) <a href="http://wart.besmella-quake.com/">Wart</a>'s lan is <b>THE</b> lan for QuakeWorld in Australia.<br><br>This weekend is set to be the biggest <a href="http://wart.besmella-quake.com/">Wart</a>'s Lan in quite a while with over 50 QuakeWorlders already registered.<br><br>It looking to be a TeamDM Orientated Lan this time with Clans such as OTAS, LIST, ZERO and others fielding full teams.<br><br>Check out <a href="http://wart.besmella-quake.com/">Wart</a>'s Lan</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99417656360286">
+<div class="newsheader"><span class="newstitle">MoreQuakeworld Webpage</span><span class="newsdate">4:09 PM - 3 July 2001</span></div>
+<div class="newscontent">The MoreQuakeWorld client now has a webpage @ <a href="http://mqwcl.n3.net/">http://mqwcl.n3.net</a>.<br><br>The MQWCL is arguably the most feature packed client out there with a lot of stuff that the players want.<br>Check it out and see if it takes your fancy.<br>(Ta to Psylex for the info).</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99403832723434">
+<div class="newsheader"><span class="newstitle">CPL Placings</span><span class="newsdate">1:45 AM - 2 July 2001</span></div>
+<div class="newscontent"><center>First Place HarlsoM (AU):<br><br>2nd Place Core (Sweden):<br><br>3rd Place czm (USA):<br><br>4th Place Fiend (USA):<br><br>5th Place Xoque and Fatality (USA):<br></center></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99403713831936">
+<div class="newsheader"><span class="newstitle">CPL 4 Year Demos.</span><span class="newsdate">1:25 AM - 2 July 2001</span></div>
+<div class="newscontent">For all of Harlsom's Demos go <a href="/challenge-tv/?mode=demos&amp;pov=Harlsom">HERE</a><br><br>For all the CPL 4 Year Demos go <a href="/challenge-tv/?mode=demos">HERE</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p9940367958865">
+<div class="newsheader"><span class="newstitle">Harlsom wins CPL!</span><span class="newsdate">1:19 AM - 2 July 2001</span></div>
+<div class="newscontent">Harlsom has won the CPL by taking out Core. I was asleep at the time, but here's what XSReality (*cough*Q3 site) had to say:<blockquote>The first game was played on DM2, which Harlsom took pretty easily 12-1. The next game was to be played on DM4, and if core could take this game from Harlsom, it would send it to Game 3 on DM6. However, Harlsom proved too overpowering for his Swedish opponent, and took the game pretty easily, 25-11.</blockquote>Congratualations to Harl, taking the win under all that pressure, especially as all the Americans were saying "CZM is going to crush Harl".</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99401173369912">
+<div class="newsheader"><span class="newstitle">Core def czm</span><span class="newsdate">6:22 PM - 1 July 2001</span></div>
+<div class="newscontent">Core has defeated czm 2 maps to 1 to eliminate the #1 seed (who seeded them again?) from the competition.<br><br>Core how has to face Harlsom in the Final. Harlsom is sure to take this win. Harl already put core into the losers bracket in an earlier round.</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99400695531600">
+<div class="newsheader"><span class="newstitle">More QW in the CPL</span><span class="newsdate">5:02 PM - 1 July 2001</span></div>
+<div class="newscontent">Owner of the CPL in #cpl4year:<blockquote>[11:51] &lt;CPL|Angel&gt; If you guys would be kind enough to start a thread at the CPL forums discussing the pros and cons of having a QuakeWorld tournament at the CPL Championship in December, it will help us make a final decision.</blockquote><br>Head to the CPL Forum <a href="http://forum.thecpl.com/">HERE</a></div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99400646359667">
+<div class="newsheader"><span class="newstitle">A BIG HELLO</span><span class="newsdate">4:54 PM - 1 July 2001</span></div>
+<div class="newscontent">A BIG HELLO goes out to all the americans who were speccing in the same <a href="http://qizmo.sci.fi/">Qizmo</a> as me Laughing at the thought of Harlsom beating CZM.<br><br>GG America. GG :)</div>
+<div class="newscomments">Sparky</div>
+</article>
+<article id="p99400626648202">
+<div class="newsheader"><span class="newstitle">OMG!!</span><span class="newsdate">4:51 PM - 1 July 2001</span></div>
+<div class="newscontent">OMG HARL BEAT CZM ASL HARL!!! SEXC CHAT??? OMG!!</div>
+<div class="newscomments">Chronos</div>
+</article>
+<article id="p99400556610003">
+<div class="newsheader"><span class="newstitle">Harl takes Winners Bracket</span><span class="newsdate">4:39 PM - 1 July 2001</span></div>
+<div class="newscontent">Harlsom has just defeated CZM in the winners bracket final.<blockquote>DM6: 8 - 7<br>DM4: 17 - 14</blockquote>GG Harl!</div>
+<div class="newscomments">Puglet</div>
+</article>
+<article id="p99394579317120">
+<div class="newsheader"><span class="newstitle">Harl to the Upper Final</span><span class="newsdate">12:03 AM - 1 July 2001</span></div>
+<div class="newscontent">Harl defeated Core in the Upper Quarter final:<br>dm2: 9 - 3<br>dm6: 13 - 6<br><br>Harl then defeated Fatality in the Upper Semi-Final<br>dm2: 2 - 3 (overtime) (tight-ass game? :)<br>dm4: 45 - 7<br>dm6: 12 - 6<br><br>Harl will now face CZM in the Upper Final 2am Our time on Monday Morning.....</div>
+<div class="newscomments">Sparky</div>
+</article><nav class="pager"><a href="2001-06.html">&laquo; June 2001</a> <a href="2001-08.html">August 2001 &raquo;</a></nav>
+</div>
+</div>
+</div>
+</body>
+</html>
